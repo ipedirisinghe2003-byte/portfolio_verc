@@ -5,12 +5,32 @@
 export declare class Navigation {
     private mobileMenuBtn;
     private navLinks;
+    private mobileBackdrop;
     private header;
+    private themeToggleBtn;
+    private skillTabs;
+    private skillPanels;
     constructor();
     /**
      * Setup mobile menu toggle
      */
     setupMobileMenu(): void;
+    /**
+     * Setup dark/light theme toggle
+     */
+    setupThemeToggle(): void;
+    /**
+     * Apply the selected theme and update the toggle icon
+     */
+    private applyTheme;
+    /**
+     * Update the theme toggle icon and screen reader label
+     */
+    private updateThemeButton;
+    /**
+     * Setup interactive skills tabs
+     */
+    setupSkillsTabs(): void;
     /**
      * Toggle mobile menu visibility
      */

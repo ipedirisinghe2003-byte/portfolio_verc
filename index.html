@@ -17,8 +17,8 @@
     <header id="header">
         <div class="container">
             <nav>
-                <a href="#" class="logo">PRASHADI</a>
-                <div class="mobile-menu-btn">
+                <a href="#home" class="logo">PRASHADI</a>
+                <div class="mobile-menu-btn" aria-label="Open mobile menu">
                     <i class="fas fa-bars"></i>
                 </div>
                 <ul class="nav-links">
@@ -29,7 +29,17 @@
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
+                <div class="nav-actions">
+                    <button type="button" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="images/resume.pdf" download class="btn btn-outline btn-cv"><i class="fas fa-download"></i> Download CV</a>
+                    <a href="https://www.linkedin.com/in/prashadi-edirisinghe/" target="_blank" rel="noopener noreferrer" class="header-avatar" title="Prashadi Edirisinghe">
+                        <img src="images/profilenew.jpeg" alt="Profile photo" onerror="this.style.display='none'">
+                    </a>
+                </div>
             </nav>
+            <div class="mobile-backdrop" aria-hidden="true"></div>
         </div>
     </header>
 
@@ -38,9 +48,10 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
+                    
                     <h1>Prashadi Edirisinghe</h1>
-                    <div class="hero-subtitle">IT Undergraduate</div>
-                    <p style="color: white;">Innovative & ambitious software developer with hands-on experience across multiple technologies. Seeking opportunities to apply technical expertise and creativity in a dynamic and challenging IT environment.</p>
+                    <h3>IT Undergraduate</h3>
+                    <p>Innovative & ambitious software developer with hands-on experience across multiple technologies. Seeking opportunities to apply technical expertise and creativity in a dynamic and challenging IT environment.</p>
                     <div class="hero-btns">
                         <a href="#projects" class="btn">View Projects</a>
                         <a href="#contact" class="btn btn-outline">Contact Me</a>
@@ -48,21 +59,21 @@
                     <div class="hero-social" style="display: flex; gap: 25px; margin-top: 40px; align-items: center;">
                         <a href="https://www.linkedin.com/in/prashadi-edirisinghe/" target="_blank" rel="noopener noreferrer" class="social-link-hero" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
                         <a href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" class="social-link-hero" title="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="tel:+940380607" class="social-link-hero" title="Phone"><i class="fas fa-phone"></i></a>
+                        <a href="tel:+94740380607" class="social-link-hero" title="Phone"><i class="fas fa-phone"></i></a>
                     </div>
                 </div>
-                <div class="profile-container">
-                    <div class="profile-photo">
-                        <div class="floating-elements">
-                            <div class="floating-element fe1"><i class="fab fa-js"></i></div>
-                            <div class="floating-element fe2"><i class="fab fa-react"></i></div>
-                            <div class="floating-element fe3"><i class="fab fa-python"></i></div>
-                            <div class="floating-element fe4"><i class="fab fa-java"></i></div>
-                        </div>
-                        <div class="profile-photo-inner">
-                            <!-- Profile image (place profile.jpeg in the project root) -->
-                            <img src="images/profile.jpeg" alt="Profile photo" class="profile-img" onerror="this.style.display='none'" loading="lazy">
-                            <i class="fas fa-user-circle"></i>
+                <div class="hero-profile">
+                    <div class="profile-container">
+                        <div class="profile-photo">
+                            <div class="floating-elements">
+                                <div class="floating-element fe1"><i class="fab fa-js"></i></div>
+                                <div class="floating-element fe2"><i class="fab fa-react"></i></div>
+                                <div class="floating-element fe3"><i class="fab fa-python"></i></div>
+                                <div class="floating-element fe4"><i class="fab fa-java"></i></div>
+                            </div>
+                            <div class="profile-photo-inner">
+                                <img src="images/profilenew.jpeg" alt="Prashadi Edirisinghe profile photo" class="profile-img" onerror="this.style.display='none'" loading="lazy">
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -70,14 +81,17 @@
         </div>
     </section>
 
+
+
     <!-- About Section -->
     <section id="about">
         <div class="container">
+            
             <h2>About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p style="color: white;">I am a current undergraduate student at the <span class="highlight">Sri Lanka Institute of Information Technology (SLIIT)</span> studying Information Technology. I'm a self-motivated, hard-working and positive student with a passion for innovative software development.</p>
-                    <p style="color: white;">With hands-on experience across multiple technologies, I'm constantly seeking to expand my knowledge and apply my technical expertise to solve real-world problems in a dynamic and challenging IT environment.</p>
+                    <p>I am a current undergraduate student at the <span class="highlight">Sri Lanka Institute of Information Technology (SLIIT)</span> studying Information Technology. I'm a self-motivated, hard-working and positive student with a passion for innovative software development.</p>
+                    <p>With hands-on experience across multiple technologies, I'm constantly seeking to expand my knowledge and apply my technical expertise to solve real-world problems in a dynamic and challenging IT environment.</p>
                     
                     <div class="about-highlights">
                         <div class="highlight-card">
@@ -88,7 +102,7 @@
                         <div class="highlight-card">
                             <i class="fas fa-laptop-code"></i>
                             <h4>Specialization</h4>
-                            <p>Full Stack Development & Mobile Applications</p>
+                            <p>Web Development & Quality Assurance</p>
                         </div>
                         <div class="highlight-card">
                             <i class="fas fa-brain"></i>
@@ -98,7 +112,7 @@
                         <div class="highlight-card">
                             <i class="fas fa-bullseye"></i>
                             <h4>Career Goal</h4>
-                            <p>Seeking software engineering opportunities</p>
+                            <p>Seeking internship opportunities</p>
                         </div>
                     </div>
                 </div>
@@ -124,9 +138,32 @@
                     </div>
                     
                     <h3 style="margin-top: 50px;">My Approach</h3>
+                   
                     <p>I believe in <span class="highlight">clean code, user-centric design, and continuous learning</span>. My development process combines technical expertise with creative problem-solving to deliver efficient and scalable solutions.</p>
-                    <a href="images/resume.pdf" download class="btn" style="margin-top: 30px;"><i class="fas fa-download"></i> Download Resume</a>
+                <p>Always learning Eager to pick up new technologies, frameworks and tools — curiosity is my favorite stack.</p></span>
+
                 </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- Internship Roles -->
+    <section class="roles-section">
+        <div class="container">
+           
+            <h2>Open to internship roles</h2>
+            <div class="role-badges">
+                <span class="role-badge">Project Management</span>
+                <span class="role-badge">Quality Assurance</span>
+                <span class="role-badge">Quality Engineering</span>
+                <span class="role-badge">UI/UX Design</span>
+                <span class="role-badge">Full stack Development</span>
+                <span class="role-badge">Software Engineering</span>
+                <span class="role-badge">DevOps</span>
+                <span class="role-badge">Data Analyst</span>
+                <span class="role-badge">Web Development</span>
+                
             </div>
         </div>
     </section>
@@ -134,15 +171,16 @@
     <!-- Education -->
     <section class="education" id="education">
         <div class="container">
+           
             <h2>Education</h2>
             <div class="education-timeline">
-                <h3>Education Timeline</h3>
+               
                 <div class="timeline">
                     <div class="timeline-item">
                         <span class="timeline-year">Since 2023</span>
                         <div class="timeline-content">
                             <h4>BSc (Hons) in Information Technology</h4>
-                            <p><span class="highlight">Sri Lanka Institute of Information Technology (SLIIT)</span></p>
+                            <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
                             <p>Specializing in Information Technology | Malabe, Sri Lanka</p>
                         </div>
                     </div>
@@ -150,9 +188,11 @@
                         <span class="timeline-year">2022</span>
                         <div class="timeline-content">
                             <h4>G.C.E Advanced Level Examination</h4>
-                            <p><span class="highlight">Poramadulla Central College</span></p>
-                            <p>Engineering Technology District 16</p>
-                            <p>Information and Communication Technology - B | Science for Technology - B | Engineering Technology - B</p>
+                            <p>Poramadulla Central College</p>
+                            <p>Stream-Engineering Technology (District 16)</p>
+                            <p>Information Technology - B</p>
+                             <p>Science for- B</p>
+                              <p>Engineering Technology - B</p>
                         </div>
                     </div>
                     <div class="timeline-item">
@@ -166,10 +206,10 @@
             </div>
         </div>
     </section>
-
     <!-- Professional Certifications -->
     <section class="certifications-section" id="certifications">
         <div class="container">
+           
             <h2>Professional Certifications</h2>
             <div class="certifications-grid">
                 <div class="cert-card">
@@ -271,14 +311,16 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="container">
+          
             <h2>Projects Portfolio</h2>
+             <h3>Web Applications</h3>
             <div class="projects-container">
                 <div class="project-card">
-                    <div class="project-img" style="background: linear-gradient(135deg, #00D4AA);">
+                    <div class="project-img" style="background: linear-gradient(135deg, #7fd5fdb5);">
                         <i class="fas fa-car"></i>
                     </div>
                     <div class="project-content">
-                     <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open Online vehicle rental  System on GitHub">Online vehicle rental System</a></h3>
+                     <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte/vehicle-rental-system" target="_blank" rel="noopener noreferrer" aria-label="Open Online vehicle rental  System on GitHub">Online vehicle rental System</a></h3>
 
                         <p>Developed a comprehensive Vehicle Rental System website for managing vehicle bookings, customer data, and rental transactions with an intuitive user interface.</p>
                         <div class="project-tech">
@@ -288,18 +330,16 @@
                             <span class="tech-tag">PHP</span>
                             <span class="tech-tag">PHPMyAdmin</span>
                         </div>
-                        <p class="project-duration"><i class="far fa-calendar-alt"></i> Duration: Three Months (Year 1 Semester 2)</p>
-                        <p><strong>Key Features:</strong> User registration, vehicle booking system, payment processing, admin dashboard</p>
                     </div>
-                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/vehicle-rental-system" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
                 </div>
                 
                 <div class="project-card">
-                    <div class="project-img" style="background: linear-gradient(135deg, #FF7675);">
+                    <div class="project-img" style="background: linear-gradient(135deg, #7ca3c8);">
                         <i class="fas fa-university"></i>
                     </div>
                     <div class="project-content">
-                        <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open Online Banking System on GitHub">Online Banking System</a></h3>
+                        <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte/Bank-App" target="_blank" rel="noopener noreferrer" aria-label="Open Online Banking System on GitHub">Online Banking System</a></h3>
                         <p>A secure web-based banking application for managing accounts, transactions, and financial operations with robust authentication and data encryption.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Java</span>
@@ -309,10 +349,8 @@
                             <span class="tech-tag">MySQL</span>
                             <span class="tech-tag">MySQL Workbench</span>
                         </div>
-                        <p class="project-duration"><i class="far fa-calendar-alt"></i> Duration: Three Months (Year 2 Semester 1)</p>
-                        <p><strong>Key Features:</strong> Account management, fund transfers, transaction history, admin controls</p>
                     </div>
-                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/Bank-App" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
                 </div>
                 
                 <div class="project-card">
@@ -320,7 +358,7 @@
                         <i class="fas fa-leaf"></i>
                     </div>
                     <div class="project-content">
-                        <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open Smart Waste Management System on GitHub">Smart Waste Management System</a></h3>
+                        <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte/Smart-Waste-Management" target="_blank" rel="noopener noreferrer" aria-label="Open Smart Waste Management System on GitHub">Smart Waste Management System</a></h3>
                         <p>WasteWise is an innovative Smart Waste Management System built using the MERN stack to promote efficient, transparent, and eco-friendly waste handling for households and organizations.</p>
                         <div class="project-tech">
                             <span class="tech-tag">MongoDB</span>
@@ -330,10 +368,48 @@
                             <span class="tech-tag">MERN Stack</span>
                             <span class="tech-tag">REST API</span>
                         </div>
-                        <p class="project-duration"><i class="far fa-calendar-alt"></i> Duration: Three Months (Year 2 Semester 2)</p>
-                        <p><strong>Key Features:</strong> Issue reporting, feedback system, payment tracking, financial summaries, automated reports</p>
                     </div>
-                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/Smart-Waste-Management" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                </div>
+                <div class="project-card">
+                    <div class="project-img" style="background: linear-gradient(135deg, #6C5CE7, #00B894);">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte/uni_portal" target="_blank" rel="noopener noreferrer" aria-label="Open UniPortal Student Support Platform on GitHub">UniPortal – Student Support Platform</a></h3>
+                        <p>Developed a student support platform using the MERN Stack . The system helps students find accommodations, match with roommates, access food and transport services, explore part-time job opportunities, and utilize educational resources through a centralized platform.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/uni_portal" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                </div>
+                <div class="project-card">
+                    <div class="project-img" style="background: linear-gradient(135deg, #0984e3, #fdcb6e);">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3><a class="project-link" href="https://github.com/ipedirisinghe2003-byte/smart-campus-paf-project" target="_blank" rel="noopener noreferrer" aria-label="Open Smart Campus Management System on GitHub">Smart Campus Management System</a></h3>
+                        <p>Developed a Smart Campus Management System using Spring Boot, React.js, and MySQL. Implemented resource booking, maintenance ticket management, notifications, and role-based access control.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">OAuth 2.0</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/smart-campus-paf-project" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
                 </div>
             </div>
             
@@ -352,7 +428,7 @@
                             <span class="tech-tag">Mobile UI/UX</span>
                         </div>
                         <p><strong>Features:</strong> Mood tracking, habit building, personalized reminders, health insights</p>
-                        <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                        <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/HealthDay" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
                     </div>
                     
                     <div class="mobile-app-card">
@@ -380,7 +456,7 @@
                             <span class="tech-tag">REST API</span>
                         </div>
                                                 <p><strong>Features:</strong> Extensive Customization ,Scheduled Delivery & Pickup, Secure Online Payments,Order management</p>
-                                <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
+                                <a class="project-github-btn" href="https://github.com/ipedirisinghe2003-byte/yummy-cake-app" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><i class="fab fa-github"></i></a>
 
                 </div>
             </div>
@@ -391,65 +467,109 @@
     <section class="skills-section" id="skills">
         <div class="container">
             <h2>Technical Expertise</h2>
-            <div class="skills-categories">
-                <div class="skill-category">
-                    <h3><i class="fas fa-layer-group"></i> Full Stack Development</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">MERN Stack</span>
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">Express.js</span>
-                        <span class="skill-tag">React.js</span>
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">Java Web (Servlets/JSP)</span>
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">JavaScript (ES6+)</span>
+            <div class="skills-layout">
+                <aside class="skills-sidebar">
+                    <button type="button" class="skills-tab active" data-category="languages"><i class="fas fa-code"></i>Languages</button>
+                    <button type="button" class="skills-tab" data-category="frontend"><i class="fas fa-display"></i>Frontend</button>
+                    <button type="button" class="skills-tab" data-category="backend"><i class="fas fa-server"></i>Backend</button>
+                    <button type="button" class="skills-tab" data-category="mobile"><i class="fas fa-mobile-alt"></i>Mobile</button>
+                    <button type="button" class="skills-tab" data-category="databases"><i class="fas fa-database"></i>Databases</button>
+                    <button type="button" class="skills-tab" data-category="devops"><i class="fas fa-cloud"></i>DevOps & Cloud</button>
+                    <button type="button" class="skills-tab" data-category="tools"><i class="fas fa-tools"></i>Tools</button>
+                    <button type="button" class="skills-tab" data-category="concepts"><i class="fas fa-lightbulb"></i>Concepts</button>
+                </aside>
+                <div class="skills-panel">
+                    <div class="skills-panel-header">
+                        <div class="panel-title"><i class="fas fa-code"></i><span>Languages</span></div>
+                        <p class="panel-description">Core languages for software development, automation, analytics, and scripting.</p>
                     </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">C++</span>
-                        <span class="skill-tag">R</span>
-                        <span class="skill-tag">Dart</span>
-                        <span class="skill-tag">Shell Scripting</span>
-                        <span class="skill-tag">Kotlin</span>
+
+                    <div class="skill-panel-content active" data-category="languages">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-java"></i></div><p>Java</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-python"></i></div><p>Python</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-js"></i></div><p>JavaScript</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-file-code"></i></div><p>TypeScript</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-database"></i></div><p>SQL</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-code"></i></div><p>C</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-code"></i></div><p>C++</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-chart-line"></i></div><p>R</p></article>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-mobile-alt"></i> Mobile Development</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">Android (Java)</span>
-                        <span class="skill-tag">Android (Kotlin)</span>
-                        <span class="skill-tag">Flutter</span>
-                        <span class="skill-tag">Dart</span>
-                        <span class="skill-tag">XML</span>
-                        <span class="skill-tag">Android Studio</span>
-                        <span class="skill-tag">Cross-Platform</span>
+
+                    <div class="skill-panel-content" data-category="frontend">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-react"></i></div><p>React</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-code"></i></div><p>Next.js</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-html5"></i></div><p>HTML5</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-css3-alt"></i></div><p>CSS3</p></article>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Database & Tools</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">SQLite</span>
-                        <span class="skill-tag">MS SQL</span>
-                        <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">Postman</span>
-                        <span class="skill-tag">Jira</span>
-                        <span class="skill-tag">Trello</span>
-                        <span class="skill-tag">CI/CD</span>
-                        <span class="skill-tag">Agile/Scrum</span>
+
+                    <div class="skill-panel-content" data-category="backend">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-node-js"></i></div><p>Node.js</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-server"></i></div><p>Express.js</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-java"></i></div><p>Spring Boot</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-php"></i></div><p>PHP</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-cubes"></i></div><p>Java Servlets</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-network-wired"></i></div><p>REST APIs</p></article>
+                        </div>
+                    </div>
+
+                    <div class="skill-panel-content" data-category="mobile">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-android"></i></div><p>Android (Kotlin)</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-android"></i></div><p>Android (Java)</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-mobile-alt"></i></div><p>Flutter</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-file-code"></i></div><p>XML</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-laptop-code"></i></div><p>Android Studio</p></article>
+                        </div>
+                    </div>
+
+                    <div class="skill-panel-content" data-category="databases">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-database"></i></div><p>MySQL</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-leaf"></i></div><p>MongoDB</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-server"></i></div><p>Oracle</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-database"></i></div><p>SQLite</p></article>
+                        </div>
+                    </div>
+
+                    <div class="skill-panel-content" data-category="devops">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-docker"></i></div><p>Docker</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-network-wired"></i></div><p>Kubernetes</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-aws"></i></div><p>AWS</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-microsoft"></i></div><p>Azure</p></article>
+                        </div>
+                    </div>
+
+                    <div class="skill-panel-content" data-category="tools">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-code-branch"></i></div><p>Git</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fab fa-github"></i></div><p>GitHub</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-edit"></i></div><p>VS Code</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-vial"></i></div><p>Postman</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-terminal"></i></div><p>Playwright</p></article>
+  
+                    </div>
+
+                    <div class="skill-panel-content" data-category="concepts">
+                        <div class="skills-grid">
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-project-diagram"></i></div><p>OOP</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-network-wired"></i></div><p>REST APIs</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-cubes"></i></div><p>MVC</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-layer-group"></i></div><p>Microservices</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-cloud"></i></div><p>Cloud Computing</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-database"></i></div><p>Data Warehousing</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-project-diagram"></i></div><p>ETL</p></article>
+                            <article class="skill-card"><div class="skill-card-icon"><i class="fas fa-chart-line"></i></div><p>Business Intelligence</p></article>
+                        </div>
                     </div>
                 </div>
             </div>
-            
+
             <!-- Soft Skills -->
             <div class="soft-skills">
                 <h3>Soft Skills & Professional Attributes</h3>
@@ -479,11 +599,7 @@
                         <h4>Responsible & Honest</h4>
                         <p>Ethical approach with strong accountability</p>
                     </div>
-                    <div class="soft-skill-card">
-                        <i class="fas fa-brain"></i>
-                        <h4>Critical Thinking</h4>
-                        <p>Analytical problem-solving and decision making</p>
-                    </div>
+                
                 </div>
             </div>
         </div>
@@ -497,7 +613,7 @@
                 <div class="contact-info">
                     <h3>Contact Information</h3>
                     <div class="contact-items">
-                        <div class="contact-item">
+                        <a class="contact-item" href="mailto:ipedirisinghe2003@gmail.com">
                             <div class="contact-icon">
                                 <i class="fas fa-envelope"></i>
                             </div>
@@ -506,8 +622,8 @@
                                 <p>ipedirisinghe2003@gmail.com</p>
                                 <p><small>Feel free to reach out!</small></p>
                             </div>
-                        </div>
-                        <div class="contact-item">
+                        </a>
+                        <a class="contact-item" href="https://www.linkedin.com/in/prashadi-edirisinghe/" target="_blank" rel="noopener noreferrer">
                             <div class="contact-icon">
                                 <i class="fab fa-linkedin"></i>
                             </div>
@@ -516,8 +632,8 @@
                                 <p>https://www.linkedin.com/in/prashadi-edirisinghe/</p>
                                 <p><small>Connect professionally</small></p>
                             </div>
-                        </div>
-                        <div class="contact-item">
+                        </a>
+                        <a class="contact-item" href="https://github.com/ipedirisinghe2003-byte" target="_blank" rel="noopener noreferrer">
                             <div class="contact-icon">
                                 <i class="fab fa-github"></i>
                             </div>
@@ -526,7 +642,7 @@
                                 <p>https://github.com/ipedirisinghe2003-byte</p>
                                 <p><small>View my projects and code</small></p>
                             </div>
-                        </div>
+                        </a>
                     </div>
                     
                     <div class="social-links">
@@ -538,6 +654,9 @@
                         </a>
                         <a href="https://github.com/ipedirisinghe2003-byte" target="_blank" class="social-link">
                             <i class="fab fa-github"></i>
+                        </a>
+                        <a href="tel:+94740380607" class="social-link">
+                            <i class="fas fa-phone"></i>
                         </a>
                     </div>
                 </div>
@@ -569,7 +688,7 @@
         <div class="container">
             <div class="footer-content">
                 <h3>Prashadi Edirisinghe</h3>
-                <p>Software Engineer | Full Stack Developer | Devops</p>
+                <p>Quality Assurance Engineer| Web Developer | Software Engineer</p>
                 
             </div>
             <div class="copyright">
