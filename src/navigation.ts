@@ -55,10 +55,24 @@ export class Navigation {
     if (!this.themeToggleBtn) return;
 
     const savedTheme = localStorage.getItem('portfolio-theme');
-    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const initialTheme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
+    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const hasManualPreference = savedTheme === 'light' || savedTheme === 'dark';
+    const initialTheme = hasManualPreference
+      ? savedTheme
+      : (systemPrefersDark.matches ? 'dark' : 'light');
 
     this.applyTheme(initialTheme as 'light' | 'dark');
+
+    const handleSystemThemeChange = (event: MediaQueryList | MediaQueryListEvent): void => {
+      if (hasManualPreference) return;
+      this.applyTheme(event.matches ? 'dark' : 'light');
+    };
+
+    if (typeof systemPrefersDark.addEventListener === 'function') {
+      systemPrefersDark.addEventListener('change', handleSystemThemeChange as EventListener);
+    } else if (typeof systemPrefersDark.addListener === 'function') {
+      systemPrefersDark.addListener(handleSystemThemeChange as (event: MediaQueryListEvent) => void);
+    }
 
     this.themeToggleBtn.addEventListener('click', () => {
       const nextTheme = document.body.classList.contains('light-theme') ? 'dark' : 'light';
@@ -72,6 +86,7 @@ export class Navigation {
    */
   private applyTheme(theme: 'light' | 'dark'): void {
     document.body.classList.toggle('light-theme', theme === 'light');
+    document.documentElement.style.colorScheme = theme;
     this.updateThemeButton(theme);
   }
 
