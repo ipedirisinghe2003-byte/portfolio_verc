@@ -75,6 +75,48 @@ body.light-theme .timeline-item {
     border-color: rgba(15, 23, 42, 0.10);
 }
 
+body.light-theme .skills-sidebar {
+    background: rgba(255, 255, 255, 0.88);
+    border-color: rgba(15, 23, 42, 0.10);
+}
+
+body.light-theme .skills-panel {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(15, 23, 42, 0.10);
+}
+
+body.light-theme .skills-tab {
+    background: rgba(15, 23, 42, 0.04);
+    color: var(--text);
+    border-color: rgba(15, 23, 42, 0.08);
+}
+
+body.light-theme .skills-tab.active {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.16), rgba(14, 165, 233, 0.12));
+    border-color: rgba(124, 58, 237, 0.32);
+    color: var(--text);
+}
+
+body.light-theme .skill-card {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(15, 23, 42, 0.10);
+    box-shadow: 0 20px 38px rgba(15, 23, 42, 0.08);
+}
+
+body.light-theme .skill-card-icon {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+}
+
+body.light-theme .skill-card p {
+    color: var(--text) !important;
+}
+
+body.light-theme .panel-description,
+body.light-theme .skill-panel-content p {
+    color: var(--text-soft) !important;
+}
+
 body.light-theme .timeline-year,
 body.light-theme .timeline-content h4,
 body.light-theme .highlight-card h4,
@@ -176,6 +218,12 @@ body.light-theme .contact-item,
 body.light-theme .contact-info,
 body.light-theme .section-label {
     background: rgba(255, 255, 255, 0.88);
+}
+
+body.light-theme .cert-view-btn {
+    background: rgba(124, 58, 237, 0.16);
+    color: var(--primary-dark);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
 }
 
 body.light-theme .timeline-item {
